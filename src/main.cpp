@@ -11,8 +11,8 @@
 
 // Weather station firmware: TFA Dostmann SKY outdoor sensor via CC1101 +
 // BME280/BMP280 indoor sensor via I2C. No WiFi - everything goes out over
-// the USB serial port as one JSON object per line (see README "Serielle
-// Ausgabe" and examples/serial_output.jsonl). The server reads those lines
+// the USB serial port as one JSON object per line (see README "Output"
+// and examples/serial_output.jsonl). The server reads those lines
 // and forwards them (e.g. to Home Assistant).
 
 namespace {
@@ -20,7 +20,7 @@ namespace {
 constexpr const char *FIRMWARE = "weather-station-serial 1.0";
 constexpr uint32_t BAUD = 115200;
 
-// --- Pins, see README "Pinbelegung" ---
+// --- Pins, see README "Wiring" ---
 constexpr uint8_t CC1101_SCK = 14;  // D5
 constexpr uint8_t CC1101_MISO = 12; // D6
 constexpr uint8_t CC1101_MOSI = 13; // D7
